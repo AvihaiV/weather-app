@@ -1,7 +1,7 @@
 # 3 AZs. Public subnets hold only the ALB and NAT; nodes and RDS live in private subnets.
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "6.8.0" # exact pin: module code changes only via a reviewed PR
+  version = "6.9.0" # exact pin: module code changes only via a reviewed PR
 
   name = local.name
   cidr = "10.20.0.0/16"
