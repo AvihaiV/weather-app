@@ -68,7 +68,7 @@ module "eks" {
 # Role for the AWS Load Balancer Controller (installed with Helm in the K8s stage).
 module "lb_controller_pod_identity" {
   source  = "terraform-aws-modules/eks-pod-identity/aws"
-  version = "2.11.0"
+  version = "2.12.0"
   # Scoped Checkov exceptions: apply ONLY to policy documents inside this pinned module (reviewed).
   # The attached one is AWS's published LB Controller policy: it must create/modify ALBs, target groups and
   # security groups whose ARNs don't exist yet, so "Resource: *" can't be narrowed; AWS limits writes with
