@@ -1,5 +1,5 @@
 # Runtime deps, pinned. Dependabot proposes updates; CI runs pip-audit on every PR.
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn==0.54.0
 psycopg[binary]==3.3.9
 prometheus-client==0.26.0
